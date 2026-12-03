@@ -1,0 +1,7 @@
+Comprovante de Transferência Pix
+Valor: R$ 89,50
+Data do Pagamento: 01/06/2026
+Destinatário: Distribuidora Borborema
+CPF/CNPJ do Destinatário: 11.222.333/0001-81
+End-to-End ID: E00000000202606011234567890
+Pagador: Mercadinho São José Ltda

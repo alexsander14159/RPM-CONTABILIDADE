@@ -1,0 +1,9 @@
+CAGEPA - COMPANHIA DE ÁGUA E ESGOTOS DA PARAÍBA
+CNPJ: 09.000.000/0001-05
+CONTA DE ÁGUA
+
+Matrícula: 987654321
+Mês de Referência: 05/2026
+Consumo de Água: 18 m³
+Valor Total: R$ 128,90
+Vencimento: 12/06/2026

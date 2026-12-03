@@ -1,0 +1,3 @@
+Documento sem campos reconhecíveis.
+Boleto sem linha digitável, sem valor e sem data de vencimento.
+Nenhum dado deve ser inventado pela extração.

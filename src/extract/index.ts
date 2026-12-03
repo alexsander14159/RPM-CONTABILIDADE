@@ -1,0 +1,11 @@
+export { extrairTextoPdf } from './pdf.js';
+export { createOcr, ocrPadrao, reconhecerTexto } from './ocr.js';
+export type { Ocr, OcrOptions } from './ocr.js';
+export { extrairNfseCg } from './nfse-cg.js';
+export { extrairEnergisa } from './energisa.js';
+export { extrairCagepa } from './cagepa.js';
+export { extrairBoleto, encontrarLinhaDigitavel } from './boleto.js';
+export { extrairNfeXml } from './nfe-xml.js';
+export { extrairPix } from './pix.js';
+export * from './helpers.js';
+export * from './types.js';

@@ -1,0 +1,9 @@
+ENERGISA PARAÍBA
+CNPJ: 09.095.183/0001-49
+CONTA DE ENERGIA ELÉTRICA
+
+Matrícula: 0012345678
+Mês de Referência: 05/2026
+Consumo de Energia: 312 kWh
+Valor a Pagar: R$ 432,18
+Vencimento: 10/06/2026

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe>
+    <infNFe Id="NFe25260511222333000181550010000001231123456782" versao="4.00">
+      <ide>
+        <cUF>25</cUF>
+        <cNF>12345678</cNF>
+        <natOp>Venda de mercadoria</natOp>
+        <mod>55</mod>
+        <serie>1</serie>
+        <nNF>123</nNF>
+        <dhEmi>2026-05-12T10:30:00-03:00</dhEmi>
+        <tpNF>1</tpNF>
+      </ide>
+      <emit>
+        <CNPJ>11222333000181</CNPJ>
+        <xNome>Distribuidora Borborema Ltda</xNome>
+        <enderEmit>
+          <xLgr>Rua Sintética</xLgr>
+          <nro>100</nro>
+          <xMun>Campina Grande</xMun>
+          <UF>PB</UF>
+        </enderEmit>
+        <IE>123456789</IE>
+      </emit>
+      <dest>
+        <CNPJ>04252011000110</CNPJ>
+        <xNome>Mercadinho São José Ltda</xNome>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>001</cProd>
+          <xProd>Material de limpeza</xProd>
+          <NCM>34022000</NCM>
+          <CFOP>5102</CFOP>
+          <uCom>UN</uCom>
+          <qCom>10.0000</qCom>
+          <vUnCom>15.0000</vUnCom>
+          <vProd>150.00</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vBC>0.00</vBC>
+          <vICMS>0.00</vICMS>
+          <vProd>150.00</vProd>
+          <vNF>150.00</vNF>
+        </ICMSTot>
+      </total>
+      <cobr>
+        <fat>
+          <nFat>123</nFat>
+          <vOrig>150.00</vOrig>
+          <vDesc>0.00</vDesc>
+          <vLiq>150.00</vLiq>
+        </fat>
+        <dup>
+          <nDup>001</nDup>
+          <dVenc>2026-06-11</dVenc>
+          <vDup>150.00</vDup>
+        </dup>
+      </cobr>
+      <infAdic>
+        <infCpl>Fixture sintética para testes</infCpl>
+      </infAdic>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00">
+    <infProt>
+      <chNFe>25260511222333000181550010000001231123456782</chNFe>
+      <dhRecbto>2026-05-12T10:31:00-03:00</dhRecbto>
+    </infProt>
+  </protNFe>
+</nfeProc>

@@ -1,0 +1,7 @@
+BOLETO BANCÁRIO
+Beneficiário: Embalagens Borborema Ltda
+CNPJ do Beneficiário: 11.222.333/0001-81
+Nosso Número: 00012345
+Vencimento: 09/06/2026
+Valor do Documento: R$ 260,00
+Linha Digitável: 34191.79001 01043.510047 91020.150008 1 84410000026000

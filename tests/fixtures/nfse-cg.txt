@@ -1,0 +1,17 @@
+PREFEITURA MUNICIPAL DE CAMPINA GRANDE
+SECRETARIA MUNICIPAL DE FINANÇAS
+NOTA FISCAL DE SERVIÇOS ELETRÔNICA - NFS-e
+
+Prestador: Contabilidade Serra Azul Ltda
+CNPJ do Prestador: 11.222.333/0001-81
+
+Tomador: Mercadinho São José Ltda
+CNPJ/CPF do Tomador: 04.252.011/0001-10
+
+Número da NFS-e: 2026000123
+Número do RPS: 4412
+Competência: 05/2026
+Data de Vencimento: 09/06/2026
+
+Valor dos Serviços: R$ 1.500,00
+Valor do ISS: R$ 75,00
