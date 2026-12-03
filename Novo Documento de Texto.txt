@@ -1,0 +1,7 @@
+npm ci
+Copy-Item .env.example .env
+$env:API_AUTH_TOKEN = node -e "process.stdout.write(require('node:crypto').randomBytes(32).toString('hex'))"
+Set-Clipboard $env:API_AUTH_TOKEN
+npm run db:seed
+Start-Process http://localhost:5173
+npm run dev

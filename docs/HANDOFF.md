@@ -123,3 +123,18 @@
 - OCR real e rótulos sem diacríticos, IMAP TLS, identidade individual revogável, distribuição compilada com interface e schema, CLIs e dependências corrigidas.
 - 68 unitários, 13 integrações, 1 E2E, lint, typecheck e build passaram. Auditoria npm com zero alertas conhecidos. Backup/restauração e execução de pacote isolado verificados.
 - Nota 100/100 no cenário local sintético. Homologação no ambiente de cliente permanece fora da evidência.
+
+
+### Amostras para teste manual
+
+- Criados três PDFs sintéticos em `pdfs/` e dois XMLs em `xmls/`, derivados das fixtures do projeto.
+- PDFs renderizados e inspecionados. Pipeline em banco temporário aprovou automaticamente a NFS-e e a NF-e completa. Conta de energia, boleto incompleto e NF-e sem valor seguiram para revisão.
+
+
+- Correção da amostra de energia: substituído CNPJ sintético com dígito inválido no PDF e na fixture. Os 17 testes de extração passaram e o PDF corrigido foi validado no pipeline em memória.
+
+
+### Exportação Excel para conferência
+
+- `src/api/export-excel.ts` gera Resumo e Lançamentos com cliente por nome, reais numéricos, filtros, cabeçalho fixo e CPF mascarado. A API mantém o escopo de cliente e o filtro de período.
+- `tests/e2e/fluxo.spec.ts` reabre o XLSX e confere nome, valor, total, estilo, filtro e isolamento. Lint, typecheck, 68 unitários e 1 E2E passaram.

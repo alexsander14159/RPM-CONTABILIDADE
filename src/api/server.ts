@@ -3,7 +3,7 @@ import { realpath } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import cors from 'cors';
-import ExcelJS from 'exceljs';
+import { criarPlanilhaLancamentos } from './export-excel.js';
 import express, { type Request, type Response, type NextFunction } from 'express';
 import multer from 'multer';
 import { z } from 'zod';
@@ -232,9 +232,7 @@ export function createApp(config: AppConfig, db: LocalDb) {
   app.get('/api/export/excel', route(async (req, res) => {
     const clienteId = escopo(req, res);
     const mes = z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/).optional().parse(req.query.mes);
-    const workbook = new ExcelJS.Workbook();
-    const planilha = workbook.addWorksheet('Lançamentos');
-    planilha.addRow(['Cliente', 'Documento', 'Tipo', 'Emitente', 'Número', 'Competência', 'Vencimento', 'Valor (centavos)']);
+    const itens: Parameters<typeof criarPlanilhaLancamentos>[0] = [];
     const lista = await documentos(clienteId ? { clienteId } : {});
     for (const doc of lista) {
       if (doc.status !== 'aprovado_auto' && doc.status !== 'aprovado_humano') continue;
@@ -242,9 +240,9 @@ export function createApp(config: AppConfig, db: LocalDb) {
       if (!lancamento?.aprovado_em) continue;
       const dados = lancamento.dados;
       if (mes && (dados.competencia?.slice(0, 7) ?? lancamento.aprovado_em.slice(0, 7)) !== mes) continue;
-      planilha.addRow([doc.cliente_id, doc.id, doc.tipo, dados.emitente_nome, dados.numero_documento,
-        dados.competencia, dados.data_vencimento, dados.valor_centavos]);
+      itens.push({ documento: doc, lancamento });
     }
+    const workbook = criarPlanilhaLancamentos(itens, mes);
     const buffer = Buffer.from(await workbook.xlsx.writeBuffer());
     res.type('application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
     res.attachment('lancamentos.xlsx').send(buffer);

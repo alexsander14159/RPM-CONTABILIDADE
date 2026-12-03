@@ -136,7 +136,14 @@ test('upload, revisão, aprovação e Excel com isolamento por cliente', async (
     expect(arquivo).toBeTruthy();
     if (!arquivo) throw new Error('Download indisponível');
     await xlsx.xlsx.readFile(arquivo);
-    expect(xlsx.getWorksheet('Lançamentos')?.getCell('H2').value).toBe(15000);
+    const planilha = xlsx.getWorksheet('Lançamentos');
+    expect(planilha?.getCell('A2').value).toBe('Cliente A');
+    expect(planilha?.getCell('H1').value).toBe('Valor (R$)');
+    expect(planilha?.getCell('H2').value).toBe(150);
+    expect(planilha?.getCell('H2').numFmt).toContain('R$');
+    expect(planilha?.views[0]).toMatchObject({ state: 'frozen', ySplit: 1 });
+    expect(planilha?.autoFilter).toBeTruthy();
+    expect(xlsx.getWorksheet('Resumo')?.getCell('B3').value).toBe(150);
     expect(xlsx.getWorksheet('Lançamentos')?.actualRowCount).toBe(2);
     const segundo = await request.post(uploadUrl, { headers, multipart: {
       cliente_id: cliente.id,
