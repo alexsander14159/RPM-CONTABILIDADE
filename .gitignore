@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+.vite/
+
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local database & sensitive runtime data
+data/
+storage/
+uploads/
+output/*.xlsx
+!tests/fixtures/**
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Test artifacts & worktrees
+coverage/
+playwright-report/
+test-results/
+.worktrees/
